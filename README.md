@@ -22,7 +22,7 @@ the design as a template. Please contact me first and wait for my written
 approval.
 
 This notice covers my original contributions where copyright applies.
-I used AI to help create the artwork and code. I don't claim exclusive
+I used AI to help create the artwork. I don't claim exclusive
 rights to purely AI-generated images or anyone else's work.
 
 Barlow Condensed and Cormorant Garamond are distributed under the SIL
