@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#190e0e">
+  <meta name="description" content="Se veckans filmer och visningstider på Kiruna Bio. Upptäck barnbio och Filmklubbens klassiker på stor duk.">
+  <title>Kiruna Bio – Veckans visningar</title>
+  <link rel="icon" href="assets/ornaments/sunburst.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/barlow-condensed-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="home.js"></script>
+</head>
+<body id="start">
+  <a class="skip" href="#filmer">Hoppa till visningar</a>
+  <div class="cinema">
+    <header>
+      <a href="#start" class="brand" aria-label="Kiruna Bio – startsidan">
+        <picture>
+          <source media="(max-width: 959px)" srcset="assets/branding/kiruna-bio-horizontal.svg">
+          <img src="assets/branding/kiruna-bio.svg" width="180" height="76" alt="Kiruna Bio">
+        </picture>
+      </a>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Öppna meny">
+        <img src="assets/ornaments/menu.svg" width="32" height="22" alt="">
+      </button>
+      <nav id="navigation" aria-label="Huvudmeny">
+        <a href="#start" aria-current="page">Start</a>
+        <button data-panel="program">Kalendarium</button>
+        <a href="#filmer">Filmer</a>
+        <button data-panel="snoraven">Barnbio</button>
+        <button data-panel="filmklubben">Evenemang</button>
+        <button data-panel="om-oss">Om oss</button>
+        <button data-panel="kontakt" class="outline">Kontakt</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="marquee" aria-labelledby="welcome">
+        <img class="facade" src="assets/photos/kiruna-marquee.jpg" fetchpriority="high"
+             alt="Kiruna Bios upplysta neonskylt en snöig vinterkväll">
+        <div class="intro">
+          <h1 id="welcome">Välkommen till
+            <img class="wordmark" src="assets/branding/kiruna-bio-wordmark.svg" alt="Kiruna Bio">
+          </h1>
+          <img class="rays" src="assets/ornaments/sunburst-divider.svg" alt="">
+          <img class="motto" src="assets/branding/kiruna-bio-tagline.svg" alt="Stora känslor. På stor duk.">
+          <button class="outline arrow" data-panel="program">Se filmprogrammet</button>
+        </div>
+      </section>
+
+      <div class="highlights">
+        <section class="screenings" id="filmer" aria-labelledby="screening-heading" tabindex="-1">
+          <h2 id="screening-heading">Veckans visningar</h2>
+          <ul class="films">
+            <li>
+              <button data-panel="norrsken" aria-haspopup="dialog">
+                <img src="assets/posters/norrsken.svg" width="150" height="224" alt="Norrsken">
+                <span>Idag <time datetime="18:00">18.00</time></span>
+              </button>
+            </li>
+            <li>
+              <button data-panel="sista-taget" aria-haspopup="dialog">
+                <img src="assets/posters/sista-taget.svg" width="150" height="224" alt="Sista tåget">
+                <span>Idag <time datetime="20:30">20.30</time></span>
+              </button>
+            </li>
+            <li>
+              <button data-panel="snoraven" aria-haspopup="dialog">
+                <img src="assets/posters/snoraven.svg" width="150" height="224" alt="Snöräven">
+                <span><span data-weekday="6">Lör 19 dec</span> <time datetime="13:00">13.00</time></span>
+              </button>
+            </li>
+            <li>
+              <button data-panel="midnattssol" aria-haspopup="dialog">
+                <img src="assets/posters/midnattssol.svg" width="150" height="224" alt="Midnattssol">
+                <span><span data-weekday="0">Sön 20 dec</span> <time datetime="16:30">16.30</time></span>
+              </button>
+            </li>
+          </ul>
+        </section>
+
+        <section class="event" aria-labelledby="event-heading">
+          <div class="event-frame">
+            <h2 id="event-heading">Våra event</h2>
+            <div class="event-copy">
+              <h3>Filmklubben</h3>
+              <p>Varje torsdag visar vi<br>klassiker på stor duk.</p>
+              <button class="outline arrow" data-panel="filmklubben" aria-label="Läs mer om Filmklubben">Läs mer</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <a href="#start" aria-label="Kiruna Bio – tillbaka till toppen">
+        <img src="assets/branding/kiruna-bio-horizontal.svg" alt="Kiruna Bio" width="243" height="37">
+      </a>
+      <p>En biograf för alla filmälskare</p>
+      <nav aria-label="Besöksinformation">
+        <button data-panel="hitta-hit">Hitta hit</button>
+        <button data-panel="tillganglighet">Tillgänglighet</button>
+        <button data-panel="kontakt">Kontakt</button>
+      </nav>
+    </footer>
+  </div>
+
+  <dialog aria-labelledby="panel-title">
+    <div class="dialog-body">
+      <button class="close" aria-label="Stäng" autofocus>×</button>
+      <p class="label" id="panel-label"></p>
+      <h2 id="panel-title"></h2>
+      <div id="panel-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>
