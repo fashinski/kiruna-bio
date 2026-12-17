@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="496" height="30" viewBox="75 301 496 30" fill="none">
+<title>Art déco divider</title>
+<defs>
+<linearGradient id="paint6_linear_22_247" x1="302.29" y1="315.655" x2="343.71" y2="315.655" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CCA36C"/>
+<stop offset="0.5" stop-color="#FFEDBF"/>
+<stop offset="1" stop-color="#DDA96D"/>
+</linearGradient>
+</defs>
+<rect x="76" y="327" width="210" height="1" fill="#E7BE83"/>
+<rect x="90" y="321" width="196" height="1" fill="#A87A52"/>
+<path d="M302.52 326.83L303.43 322.6L318.22 327.76L318.13 328.17L302.52 326.83ZM302.29 319.1L304.8 315L318.9 326.24L318.69 326.59L302.29 319.1ZM305.58 311.56L309.6 308.32L320.06 325.03L319.74 325.29L305.58 311.56ZM311.95 305.84L317.02 304.04L321.55 324.28L321.16 324.42L311.95 305.84ZM320.28 303.14H325.72L323.21 324.06H322.79L320.28 303.14ZM328.98 304.04L334.05 305.84L324.84 324.42L324.45 324.28L328.98 304.04ZM336.4 308.32L340.42 311.56L326.26 325.29L325.94 325.03L336.4 308.32ZM341.2 315L343.71 319.1L327.31 326.59L327.1 326.24L341.2 315ZM342.57 322.6L343.48 326.83L327.87 328.17L327.78 327.76L342.57 322.6Z" fill="url(#paint6_linear_22_247)"/>
+<rect x="360" y="327" width="210" height="1" fill="#E7BE83"/>
+<rect x="360" y="321" width="196" height="1" fill="#A87A52"/>
+</svg>

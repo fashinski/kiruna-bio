@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="104" viewBox="0 0 1280 104" fill="none">
+<title>Header frame</title>
+<rect x="32" y="10" width="1216" height="1" fill="#E7BE83"/>
+<rect x="14" y="28" width="1" height="76" fill="#E7BE83"/>
+<rect x="14" y="28" width="18" height="1" fill="#E7BE83"/>
+<rect x="32" y="10" width="1" height="18" fill="#E7BE83"/>
+<path d="M32 24L36 28L32 32L28 28L32 24Z" fill="#E7BE83"/>
+<rect x="1266" y="28" width="1" height="76" fill="#E7BE83"/>
+<rect x="1248" y="28" width="18" height="1" fill="#E7BE83"/>
+<rect x="1248" y="10" width="1" height="18" fill="#E7BE83"/>
+<path d="M1248 24L1252 28L1248 32L1244 28L1248 24Z" fill="#E7BE83"/>
+<rect y="103" width="1280" height="1" fill="#E7BE83"/>
+</svg>
